@@ -1,0 +1,262 @@
+Script started on 2026-04-07 10:57:17-04:00 [TERM="xterm-256color" TTY="/dev/pts/24" COLUMNS="80" LINES="24"]
+[?2004hszhen222@compute:~/3305/Assignment-5$ ./asg5
+[?2004lTrain 0 ENTERS Station 0
+	Station 0 has 500 passengers left to pick up
+	Train 0 is at Station 0 and has 0/100 passengers
+		Loading passengers...
+	Train 0 is at Station 0 and has 100/100 passengers
+	Station 0 has 400 passengers left to pick up
+Train 0 LEAVES Station 0
+Train 1 ENTERS Station 0
+	Station 0 has 400 passengers left to pick up
+	Train 1 is at Station 0 and has 0/50 passengers
+		Loading passengers...
+	Train 1 is at Station 0 and has 50/50 passengers
+	Station 0 has 350 passengers left to pick up
+Train 1 LEAVES Station 0
+Train 0 ENTERS Station 1
+	Station 1 has 50 passengers left to arrive
+	Train 0 is at Station 1 and has 100/100 passengers
+		Unloading passengers...
+	Train 0 is at Station 1 and has 50/100 passengers
+	Station 1 has 0 passengers left to arrive
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 1 and has 50/50 passengers
+	Station 1 has 0 passengers left to arrive
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 2
+	Station 2 has 100 passengers left to arrive
+	Train 0 is at Station 2 and has 50/100 passengers
+		Unloading passengers...
+	Train 0 is at Station 2 and has 0/100 passengers
+	Station 2 has 50 passengers left to arrive
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 2
+	Station 2 has 50 passengers left to arrive
+	Train 1 is at Station 2 and has 50/50 passengers
+		Unloading passengers...
+	Train 1 is at Station 2 and has 0/50 passengers
+	Station 2 has 0 passengers left to arrive
+Train 1 LEAVES Station 2
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 0/100 passengers
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 0/50 passengers
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 0
+	Station 0 has 350 passengers left to pick up
+	Train 0 is at Station 0 and has 0/100 passengers
+		Loading passengers...
+	Train 0 is at Station 0 and has 100/100 passengers
+	Station 0 has 250 passengers left to pick up
+Train 0 LEAVES Station 0
+Train 1 ENTERS Station 0
+	Station 0 has 250 passengers left to pick up
+	Train 1 is at Station 0 and has 0/50 passengers
+		Loading passengers...
+	Train 1 is at Station 0 and has 50/50 passengers
+	Station 0 has 200 passengers left to pick up
+Train 1 LEAVES Station 0
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 100/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 1 and has 100/100 passengers
+	Station 1 has 0 passengers left to arrive
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 1 and has 50/50 passengers
+	Station 1 has 0 passengers left to arrive
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 100/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 2 and has 100/100 passengers
+	Station 2 has 0 passengers left to arrive
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 1 is at Station 2 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 2 and has 50/50 passengers
+	Station 2 has 0 passengers left to arrive
+Train 1 LEAVES Station 2
+Train 0 ENTERS Station 3
+	Station 3 has 250 passengers left to arrive
+	Train 0 is at Station 3 and has 100/100 passengers
+		Unloading passengers...
+	Train 0 is at Station 3 and has 0/100 passengers
+	Station 3 has 150 passengers left to arrive
+Train 0 LEAVES Station 3
+Train 1 ENTERS Station 3
+	Station 3 has 150 passengers left to arrive
+	Train 1 is at Station 3 and has 50/50 passengers
+		Unloading passengers...
+	Train 1 is at Station 3 and has 0/50 passengers
+	Station 3 has 100 passengers left to arrive
+Train 1 LEAVES Station 3
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 0/100 passengers
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 1 is at Station 2 and has 0/50 passengers
+Train 1 LEAVES Station 2
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 0/100 passengers
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 0/50 passengers
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 0
+	Station 0 has 200 passengers left to pick up
+	Train 0 is at Station 0 and has 0/100 passengers
+		Loading passengers...
+	Train 0 is at Station 0 and has 100/100 passengers
+	Station 0 has 100 passengers left to pick up
+Train 0 LEAVES Station 0
+Train 1 ENTERS Station 0
+	Station 0 has 100 passengers left to pick up
+	Train 1 is at Station 0 and has 0/50 passengers
+		Loading passengers...
+	Train 1 is at Station 0 and has 50/50 passengers
+	Station 0 has 50 passengers left to pick up
+Train 1 LEAVES Station 0
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 100/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 1 and has 100/100 passengers
+	Station 1 has 0 passengers left to arrive
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 1 and has 50/50 passengers
+	Station 1 has 0 passengers left to arrive
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 100/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 2 and has 100/100 passengers
+	Station 2 has 0 passengers left to arrive
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 1 is at Station 2 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 2 and has 50/50 passengers
+	Station 2 has 0 passengers left to arrive
+Train 1 LEAVES Station 2
+Train 0 ENTERS Station 3
+	Station 3 has 100 passengers left to arrive
+	Train 0 is at Station 3 and has 100/100 passengers
+		Unloading passengers...
+	Train 0 is at Station 3 and has 0/100 passengers
+	Station 3 has 0 passengers left to arrive
+Train 0 LEAVES Station 3
+Train 1 ENTERS Station 3
+	Station 3 has 0 passengers left to arrive
+	Train 1 is at Station 3 and has 50/50 passengers
+		<Nothing more to do>...
+	Train 1 is at Station 3 and has 50/50 passengers
+	Station 3 has 0 passengers left to arrive
+Train 1 LEAVES Station 3
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 0/100 passengers
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 4
+	Station 4 has 100 passengers left to arrive
+	Train 1 is at Station 4 and has 50/50 passengers
+		Unloading passengers...
+	Train 1 is at Station 4 and has 0/50 passengers
+	Station 4 has 50 passengers left to arrive
+Train 1 LEAVES Station 4
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 0/100 passengers
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 3
+	Station 3 has 0 passengers left to arrive
+	Train 1 is at Station 3 and has 0/50 passengers
+Train 1 LEAVES Station 3
+Train 0 ENTERS Station 0
+	Station 0 has 50 passengers left to pick up
+	Train 0 is at Station 0 and has 0/100 passengers
+		Loading passengers...
+	Train 0 is at Station 0 and has 50/100 passengers
+	Station 0 has 0 passengers left to pick up
+Train 0 LEAVES Station 0
+Train 1 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 1 is at Station 2 and has 0/50 passengers
+Train 1 LEAVES Station 2
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 50/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 1 and has 50/100 passengers
+	Station 1 has 0 passengers left to arrive
+Train 0 LEAVES Station 1
+Train 1 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 1 is at Station 1 and has 0/50 passengers
+Train 1 LEAVES Station 1
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 50/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 2 and has 50/100 passengers
+	Station 2 has 0 passengers left to arrive
+Train 0 LEAVES Station 2
+Train 1 ENTERS Station 0
+Train 1 LEAVES Station 0
+Train 0 ENTERS Station 3
+	Station 3 has 0 passengers left to arrive
+	Train 0 is at Station 3 and has 50/100 passengers
+		<Nothing more to do>...
+	Train 0 is at Station 3 and has 50/100 passengers
+	Station 3 has 0 passengers left to arrive
+Train 0 LEAVES Station 3
+Train 0 ENTERS Station 4
+	Station 4 has 50 passengers left to arrive
+	Train 0 is at Station 4 and has 50/100 passengers
+		Unloading passengers...
+	Train 0 is at Station 4 and has 0/100 passengers
+	Station 4 has 0 passengers left to arrive
+Train 0 LEAVES Station 4
+Train 0 ENTERS Station 3
+	Station 3 has 0 passengers left to arrive
+	Train 0 is at Station 3 and has 0/100 passengers
+Train 0 LEAVES Station 3
+Train 0 ENTERS Station 2
+	Station 2 has 0 passengers left to arrive
+	Train 0 is at Station 2 and has 0/100 passengers
+Train 0 LEAVES Station 2
+Train 0 ENTERS Station 1
+	Station 1 has 0 passengers left to arrive
+	Train 0 is at Station 1 and has 0/100 passengers
+Train 0 LEAVES Station 1
+Train 0 ENTERS Station 0
+Train 0 LEAVES Station 0
+[?2004hszhen222@compute:~/3305/Assignment-5$ exit
+[?2004lexit
+
+Script done on 2026-04-07 10:59:40-04:00 [COMMAND_EXIT_CODE="0"]
